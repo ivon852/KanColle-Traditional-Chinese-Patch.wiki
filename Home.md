@@ -1,1 +1,1 @@
-Welcome to the KanColle-Traditional-Chinese-Patch wiki!
+這個模組需要KCCProxy來運作，可搭配其他瀏覽器來使用。
