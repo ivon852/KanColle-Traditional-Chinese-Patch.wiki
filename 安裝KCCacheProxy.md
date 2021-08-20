@@ -1,5 +1,5 @@
 KCCacheProxy是一個跨平台的代理程式，可以繞過IP限制(403錯誤)，使用預先準備的快取檔案進入遊戲，因此也能進行魔改。\
-由於只是個代理程式，所以能配合其他瀏覽器使用。
+由於只是個代理程式，所以能配合其他瀏覽器/輔助程式使用。
 
 # 基本安裝
 可參考作者的[影片教學](https://www.youtube.com/watch?v=Dog1zKAAWeI)。
@@ -30,8 +30,18 @@ document.cookie=`ckcy=1;expires=${expires};path=/netgame;domain=.dmm.com`
 ![](https://i.imgur.com/JEYKBSL.png)
 
 # 配合poi使用
+1. 基本設定裡設定DMM地區Cookie
+![](https://i.imgur.com/Mtcmj9L.png)
+2. 設定網路代理，埠調整為8081，這樣poi就會走KCCP的代理，重新載入遊戲。
+![](https://i.imgur.com/kyLVoWn.png)
 
-# 配合74式電子觀測儀使用
+# 配合七四式電子観測儀使用
+1. 左上角「ファイル」，按「設定」。\
+「ポート」填8081，並勾選「システムプロキシを利用」，儲存後重新啟動七四式。
+![](https://i.imgur.com/LxeH8jS.png)
 
 # 除錯
-如果網路正常，proxy或KCCProxy卻無法運作，試著對圖示按右鍵，Restart，並重新啟動瀏覽器。
+KCCP的介面會顯示log，可查看是否正常運作。\
+![](https://i.imgur.com/r50XS5w.png)
+如果網路正常，proxy或KCCProxy卻無法運作，試著對圖示按右鍵，Restart，並重新啟動瀏覽器。\
+如果使用魔改，圖片卻沒有變化，請試著刪除瀏覽器快取。
