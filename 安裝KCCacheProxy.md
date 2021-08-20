@@ -1,6 +1,6 @@
 KCCacheProxy是一個跨平台的代理程式，可以繞過IP限制(403錯誤)，使用預先準備的快取檔案進入遊戲，因此也能進行魔改。\
-由於只是個代理程式，所以能配合其他瀏覽器/輔助程式使用。
-![](https://raw.githubusercontent.com/Tibowl/KCCacheProxy/master/src/electron/icon.ico)
+由於只是個代理程式，所以能配合其他瀏覽器或輔助程式使用。\
+![](https://i.imgur.com/xIJCZiF.png)
 
 # 基本安裝
 可參考作者的[影片教學](https://www.youtube.com/watch?v=Dog1zKAAWeI)。
