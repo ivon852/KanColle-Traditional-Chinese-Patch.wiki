@@ -37,11 +37,11 @@ document.cookie=`ckcy=1;expires=${expires};path=/netgame;domain=.dmm.com`
 
 # 配合七四式電子観測儀使用
 1. 左上角「ファイル」，按「設定」。\
-「ポート」填8081，並勾選「システムプロキシを利用」，儲存後重新啟動七四式。
+「ポート」填8081，並勾選「システムプロキシを利用」，按OK後重新啟動七四式。
 ![](https://i.imgur.com/LxeH8jS.png)
 
 # 除錯
 KCCP的介面會顯示log，可查看是否正常運作。\
-![](https://i.imgur.com/r50XS5w.png)
+![](https://i.imgur.com/r50XS5w.png)\
 如果網路正常，proxy或KCCProxy卻無法運作，試著對圖示按右鍵，Restart，並重新啟動瀏覽器。\
 如果使用魔改，圖片卻沒有變化，請試著刪除瀏覽器快取。
