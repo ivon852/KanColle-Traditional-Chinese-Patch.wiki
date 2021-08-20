@@ -1,4 +1,5 @@
-KCCacheProxy是一個跨平台的代理程式，可以繞過IP限制(403錯誤)，使用預先準備的快取檔案進入遊戲，因此也能進行魔改。
+KCCacheProxy是一個跨平台的代理程式，可以繞過IP限制(403錯誤)，使用預先準備的快取檔案進入遊戲，因此也能進行魔改。\
+由於只是個代理程式，所以能配合其他瀏覽器使用。
 
 # 基本安裝
 可參考作者的[影片教學](https://www.youtube.com/watch?v=Dog1zKAAWeI)。
@@ -13,8 +14,8 @@ KCCacheProxy是一個跨平台的代理程式，可以繞過IP限制(403錯誤)�
 最後按下綠色的Save。
 ![](https://i.imgur.com/KBmiTTH.png)
 
-# 瀏覽器的設定方法
-1. 瀏覽器要先烤過餅乾:
+# Chrome的設定方法
+1. Chrome要先烤過餅乾:
 在DMM的首頁按下F12，切換到console頁籤，輸入以下程式碼按enter。
 ```
 expires=new Date(+new Date()+31536e6).toUTCString()
