@@ -16,8 +16,10 @@ KCCacheProxy是一個跨平台的代理程式，可以繞過IP限制(403錯誤)�
 # 瀏覽器的設定方法
 1. 瀏覽器要先烤過餅乾:
 在DMM的首頁按下F12，切換到cosole頁籤，輸入以下程式碼按enter。
-`expires=new Date(+new Date()+31536e6).toUTCString()
-document.cookie=`ckcy=1;expires=${expires};path=/netgame;domain=.dmm.com``
+```
+expires=new Date(+new Date()+31536e6).toUTCString()
+document.cookie=`ckcy=1;expires=${expires};path=/netgame;domain=.dmm.com`
+```
 
 2. 再設定proxy。\
 安裝擴充元件[Proxy SwitchyOmega](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif?hl=zh-TW)為例，將預設的proxy情景模式按圖調整，之後按下套用選項\
