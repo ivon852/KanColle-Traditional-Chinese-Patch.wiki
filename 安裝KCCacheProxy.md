@@ -36,7 +36,7 @@ document.cookie=`ckcy=1;expires=${expires};path=/netgame;domain=.dmm.com`
 ![](https://i.imgur.com/kyLVoWn.png)
 
 # 配合七四式電子観測儀使用
-1. 左上角「ファイル」，按「設定」。\
+左上角「ファイル」，按「設定」。\
 「ポート」填8081，並勾選「システムプロキシを利用」，按OK後重新啟動七四式。
 ![](https://i.imgur.com/LxeH8jS.png)
 
