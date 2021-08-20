@@ -1,7 +1,7 @@
 KCCacheProxy是一個跨平台的代理程式，可以繞過IP限制(403錯誤)，使用預先準備的快取檔案進入遊戲，因此也能進行魔改。
 
 # 基本安裝
-可參考作者的[影片教學](https://www.youtube.com/watch?v=Dog1zKAAWeI)。\
+可參考作者的[影片教學](https://www.youtube.com/watch?v=Dog1zKAAWeI)。
 
 1. 到Tibowl的[release頁面](https://github.com/Tibowl/KCCacheProxy/releases)下載程式 (Windows 選x64版)\
 接著安裝到電腦上。
@@ -14,7 +14,15 @@ KCCacheProxy是一個跨平台的代理程式，可以繞過IP限制(403錯誤)�
 ![](https://i.imgur.com/KBmiTTH.png)
 
 # 瀏覽器的設定方法
-1. 瀏覽器要先烤過餅乾，再設定proxy。
+1. 瀏覽器要先烤過餅乾:
+DMM的首頁按下F12，切換到cosole頁籤，輸入以下程式碼按enter。
+``
+
+2.再設定proxy。\
+安裝擴充元件[Proxy SwitchyOmega](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif?hl=zh-TW)為例，將預設的proxy情景模式按圖調整，之後按下套用選項\
+![](https://i.imgur.com/W8v1Rkn.png)
+
+3. 重新啟動瀏覽器，在艦隊Collection的頁面，切換到用proxy連線。
 
 
 # 配合poi使用
@@ -22,4 +30,4 @@ KCCacheProxy是一個跨平台的代理程式，可以繞過IP限制(403錯誤)�
 # 配合74式電子觀測儀使用
 
 # 除錯
-如果網路正常，KCCProxy卻無法運作，試著對圖示按右鍵，Restart。
+如果網路正常，proxy或KCCProxy卻無法運作，試著對圖示按右鍵，Restart，並重新啟動瀏覽器。
