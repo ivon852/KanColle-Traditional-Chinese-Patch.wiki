@@ -10,6 +10,7 @@ KCCacheProxy是一個跨平台的代理程式，可以繞過IP限制(403錯誤)�
 
 2. KCCProxy會顯示在右下角的系統匣。連按開啟介面，按照下圖中設定:\
 勾選Start in system tray\
+Start up with system可不勾\
 勾選Bypass checking for gadget updates on gadget server\
 按下Import built-in basic cache dump\
 最後按下綠色的Save。
@@ -44,5 +45,5 @@ document.cookie=`ckcy=1;expires=${expires};path=/netgame;domain=.dmm.com`
 # 除錯
 KCCP的介面會顯示log，可查看是否正常運作。\
 ![](https://i.imgur.com/r50XS5w.png)\
-如果網路正常，proxy或KCCProxy卻無法運作，試著對圖示按右鍵，Restart，並重新啟動瀏覽器。\
+如果網路正常，proxy或KCCProxy卻無法運作，試著對KCCProxy的圖示按右鍵，Restart，並重新啟動瀏覽器。\
 如果使用魔改，圖片卻沒有變化，請試著刪除瀏覽器快取。
