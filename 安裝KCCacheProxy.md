@@ -10,9 +10,9 @@ KCCacheProxy是一個跨平台的代理程式，可以繞過IP限制(403錯誤)�
 
 2. KCCProxy會顯示在右下角的系統匣。連按開啟介面，按照下圖中設定:\
 勾選Start in system tray\
-Start up with system可不勾\
+勾選Start up with system開機自動啟動\
 勾選Bypass checking for gadget updates on gadget server\
-按下Import built-in basic cache dump\
+按下Import built-in basic cache dump匯入最小化快取\
 最後按下綠色的Save。
 ![](https://i.imgur.com/KBmiTTH.png)
 
