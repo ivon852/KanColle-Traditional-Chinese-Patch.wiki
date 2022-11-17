@@ -31,6 +31,9 @@ document.cookie=`ckcy=1;expires=${expires};path=/netgame;domain=.dmm.com`
 3. 重新啟動瀏覽器，在艦隊Collection的頁面，切換到用proxy連線。\
 ![](https://i.imgur.com/JEYKBSL.png)
 
+4. 如果你有使用KC3：在KC3設定裡面取消勾選「使用代理繞過區域限制」。
+![](https://i.imgur.com/3RQbPd9.png)
+
 # 配合poi使用
 1. 基本設定裡設定DMM地區Cookie
 ![](https://i.imgur.com/Mtcmj9L.png)
